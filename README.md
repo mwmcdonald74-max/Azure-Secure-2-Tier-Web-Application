@@ -1,6 +1,6 @@
-# Perplexity ReadMe File - Azure Lab 02: Secure 2-Tier Web Application (IaaS)
+# ReadMe - Azure Lab 02: Secure 2-Tier Web Application
 
-A hands-on, repeatable lab that builds a segmented 2-tier network in Microsoft Azure: an internet-facing web server in a public subnet and a database server in a private subnet with no public IP, reachable only from the web tier. Every phase includes both Azure Portal and Azure CLI instructions.
+A hands-on, repeatable lab that builds a segmented 2-tier network in Microsoft Azure: an internet-facing web server in a public subnet and a database server in a private subnet with no public IP, reachable only from the web tier. Each phase includes instructions for both the Azure Portal and Azure CLI.
 
 **Skills demonstrated:** Azure VNet design and CIDR planning, subnet segmentation, Network Security Groups, defense-in-depth, SSH key handling, CLI automation, and production-hardening analysis.
 
@@ -40,7 +40,7 @@ This procedure (SOP-AZ-002) details the deterministic deployment of a classic 2-
 
 ### Topology Diagram
 
-![Image.tiff](Perplexity%20ReadMe%20File%20-%20Azure%20Lab%2002%3A%20Secure%202-Tier%20Web%20Application%20(IaaS).assets/Image.tiff)
+![Lab02]
 
 ### Request & Data Flow Summary
 
