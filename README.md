@@ -14,7 +14,7 @@
 
 ## 1. Objective & Scope
 
-This Standard Operating Procedure (SOP) details the deterministic deployment of a classic 2-tier Infrastructure-as-a-Service (IaaS) network architecture in Microsoft Azure. You will provision a segmented Virtual Network (`vnet-lab02`) containing a **Public Subnet** (`snet-web`) for an internet-facing Web Server (`vm-web-01`) and a **Private Subnet** (`snet-db`) for an isolated Database Server (`vm-db-01`). Network Security Groups (NSGs) and IP allocation policies ensure the database tier has zero direct internet exposure and accepts internal traffic only from the web tier.
+This lab details deploying a classic 2-tier Infrastructure-as-a-Service (IaaS) network architecture in Microsoft Azure. You will provision a segmented Virtual Network (`vnet-lab02`) containing a **Public Subnet** (`snet-web`) for an internet-facing Web Server (`vm-web-01`) and a **Private Subnet** (`snet-db`) for an isolated Database Server (`vm-db-01`). Network Security Groups (NSGs) and IP allocation policies ensure the database tier has zero direct internet exposure and accepts internal traffic only from the web tier.
 
 ---
 
