@@ -22,30 +22,7 @@ This lab details deploying a classic 2-tier Infrastructure-as-a-Service (IaaS) n
 
 ### Topology Diagram
 
-```mermaid
-flowchart TD
-    Internet((Public Internet))
 
-    subgraph Azure["Azure Subscription — Resource Group: rg-lab02-&lt;yourname&gt; (East US)"]
-        subgraph VNet["Virtual Network: vnet-lab02 (10.0.0.0/16)"]
-            subgraph WebSubnet["Public Subnet: snet-web (10.0.1.0/24)"]
-                WebNSG["NSG: vm-web-01-nsg<br/>Allow Inbound: HTTP (80), SSH (22)"]
-                WebVM["VM: vm-web-01<br/>Ubuntu 20.04 LTS | Standard_B1s<br/>Public IP: Standard SKU<br/>Private IP: 10.0.1.4"]
-            end
-
-            subgraph DBSubnet["Private Subnet: snet-db (10.0.2.0/24)"]
-                DBNSG["NSG: vm-db-01-nsg<br/>Rule 100: Allow-Web-Subnet (10.0.1.0/24)"]
-                DBVM["VM: vm-db-01<br/>Ubuntu 20.04 LTS | Standard_B1s<br/>Public IP: NONE<br/>Private IP: 10.0.2.4"]
-            end
-        end
-    end
-
-    Internet -- "SSH (TCP 22) / HTTP (TCP 80)" --> WebNSG
-    WebNSG --> WebVM
-    WebVM -- "Internal VNet Traffic (ICMP / DB Ports)" --> DBNSG
-    DBNSG --> DBVM
-    Internet -. "BLOCKED (No Public IP)" .-x DBVM
-```
 
 ### Request & Data Flow Summary
 1. **External Ingress:** Administrative traffic (SSH/22) and web traffic (HTTP/80) originate from the public internet and hit the Standard Public IP attached to `vm-web-01` in `snet-web`.
