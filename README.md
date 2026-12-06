@@ -1,5 +1,5 @@
 [lab_02_secure_2_tier_web_application_readme.md](https://github.com/user-attachments/files/35927861/lab_02_secure_2_tier_web_application_readme.md)
-# Lab_02_secure_2_tier_web_application# SOP-AZ-002: Building a Secure 2-Tier Web Application (IaaS)
+# Lab_02_secure_2_tier_web_application# 
 
 | Metadata Field | Value |
 | :--- | :--- |
