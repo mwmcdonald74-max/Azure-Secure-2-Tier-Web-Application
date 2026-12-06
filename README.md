@@ -40,7 +40,8 @@ This procedure (SOP-AZ-002) details the deterministic deployment of a classic 2-
 
 ### Topology Diagram
 
-![Lab02_image.jpeg]
+![Lab_02_secure_2_tier_web_application](./image.jpeg)
+
 
 ### Request & Data Flow Summary
 
