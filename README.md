@@ -1,4 +1,4 @@
-# ReadMe - Azure Lab 02: Secure 2-Tier Web Application
+# Secure 2-Tier Web Application
 
 A hands-on, repeatable lab that builds a segmented 2-tier network in Microsoft Azure: an internet-facing web server in a public subnet and a database server in a private subnet with no public IP, reachable only from the web tier.
 
