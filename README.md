@@ -1,5 +1,7 @@
 # Secure 2-Tier Web Application
 
+Lab Video: https://www.loom.com/share/f3de4480e2d44780841a30d8f02c7b75
+
 A hands-on, repeatable lab that builds a segmented 2-tier network in Microsoft Azure: an internet-facing web server in a public subnet and a database server in a private subnet with no public IP, reachable only from the web tier.
 
 **Skills demonstrated:** Azure VNet design and CIDR planning, subnet segmentation, Network Security Groups, defense-in-depth, SSH key handling, and production-hardening analysis.
